@@ -1,0 +1,134 @@
+.popular_formations {
+    padding: 80px 0;
+    background: #FFFFFF;
+}
+
+.section_title {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 40px;
+    color: #152237;
+}
+
+.formations_grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.see_more_container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.btn_see_more {
+    padding: 12px 30px;
+    background: #FFFFFF;
+    border: 1px solid #152237;
+    border-radius: 6px;
+    color: #152237;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn_see_more:hover {
+    background: #152237;
+    color: #FFFFFF;
+}
+
+.formation_card {
+    background: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+    padding-bottom: 25px;
+}
+
+.formation_card h2,
+.formation_card .author,
+.formation_card .rating,
+.formation_card .desc {
+    padding: 0 20px;
+}
+
+.card_img_wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.card_img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.card_price_tag {
+    position: absolute;
+    bottom: -15px;
+    right: 15px;
+    background: #152237;
+    color: #FFFFFF;
+    padding: 8px 18px;
+    border-radius: 100px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.price_current {
+    font-weight: 800;
+    font-size: 16px;
+}
+
+.price_old {
+    font-size: 13px;
+    text-decoration: line-through;
+    opacity: 0.7;
+}
+
+.formation_card h2 {
+    font-size: 20px;
+    font-weight: 800;
+    margin: 20px 0 10px;
+    color: #152237;
+}
+
+.author {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.rating {
+    margin-bottom: 15px;
+}
+
+.rating img {
+    height: 15px;
+}
+
+.desc {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333;
+}
+
+@media (max-width: 992px) {
+    .formations_grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .formations_grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section_title {
+        text-align: center;
+        font-size: 28px;
+    }
+}

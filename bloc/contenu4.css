@@ -1,0 +1,63 @@
+.advantages {
+    padding: 80px 0;
+    background: #F5F5F5;
+}
+
+.advantages_title {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 40px;
+    color: #152237;
+}
+
+.advantages_block {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.advantages_list {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.advantage_item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.advantage_item img {
+    width: 40px;
+    height: 40px;
+}
+
+.advantage_item p {
+    font-size: 18px;
+    font-weight: 500;
+    color: #152237;
+}
+
+.advantages_img {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.advantages_img img {
+    max-width: 550px;
+    width: 100%;
+}
+
+@media (max-width: 900px) {
+    .advantages_block {
+        flex-direction: column-reverse;
+    }
+
+    .advantages_title {
+        text-align: center;
+    }
+}

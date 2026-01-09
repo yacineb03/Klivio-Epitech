@@ -1,0 +1,74 @@
+@import url(bloc/nav.css);
+@import url(bloc/hero.css);
+@import url(bloc/contenu.css);
+@import url(bloc/contenu2.css);
+@import url(bloc/contenu3.css);
+@import url(bloc/contenu4.css);
+@import url(bloc/contenu5.css);
+@import url(bloc/contenu6.css);
+@import url(bloc/contenu7.css);
+@import url(bloc/footer.css);
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.5;
+    overflow-x: hidden;
+    color: #152237;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+button {
+    font-family: 'Montserrat', sans-serif;
+    outline: none;
+    border: none;
+    cursor: pointer;
+}
+
+a {
+    transition: 0.3s;
+}
+
+a:hover {
+    opacity: 0.8;
+}
+
+@media (max-width: 1200px) {
+    .container {
+        max-width: 960px;
+    }
+}
+
+@media (max-width: 992px) {
+    .container {
+        max-width: 720px;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: 28px !important;
+    }
+}

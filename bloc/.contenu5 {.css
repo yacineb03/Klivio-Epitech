@@ -1,0 +1,51 @@
+.contenu5 {
+    background-color: rgb(22, 173, 78);
+    width: 1,680px;
+    height: 641px;
+    opacity: 1px;
+}
+.contenu5_h1 {
+  text-align: center;
+    margin-left: 25%;
+
+}
+.container5 {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.container5_p {
+    padding-top: 1px;
+    font-family: Montserrat;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 28px;
+    letter-spacing: -1.5%;
+    margin-top: 8%;
+    margin-left: 2%;
+    width: 616px;
+    height: 352px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 20px;
+
+}
+.container5_items {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    margin-top: 7%;
+    margin-left: 7%;
+
+}
+
+.container5_img {
+    width: 729px;
+    height: 487px;
+    margin-left: 50px;
+
+}
+
